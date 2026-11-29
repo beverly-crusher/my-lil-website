@@ -29,7 +29,7 @@
 
 .homeheader{
 	background-image: url(../img/scaffold.png);
-	width: 1920px;
+	width: 100%;
 	height: 254px;
 }
 
@@ -45,7 +45,7 @@
 .homebody{
 	background-image: url(../img/concrete-collage.png);
 	margin: 0px;
-	width: 1920px;
+	width: 100%;
 	height: 1080px;
 }	
 
@@ -245,6 +245,44 @@
 	padding: 60px 60px 60px 60px;
 }
 
+.home-eulogy{
+	display: inline-block;
+	background-image: url(../img/home-eulogy.jpg);
+	width: 200px;
+	height: 191px;
+	font-size: 45px;
+	color: transparent;
+	text-align: center;
+	text-decoration: none;
+}
+
+.home-eulogy:hover{
+	display: block;
+	background-image: url(../img/home-eulogy.jpg);
+	width: 200px;
+	height: 191px;
+	font-size: 45px;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+}
+
+.home-eulogy:active{
+	display: inline-block;
+	background-image: url(../img/home-eulogy.jpg);
+	width: 200px;
+	height: 191px;
+	font-size: 45px;
+	color: black;
+	text-align: center;
+	text-decoration: none;
+}
+
+.home-eulogy-xy{
+	float: left;
+	padding: 60px 60px 60px 60px;
+}
+
 .home-space{
 	display: inline-block;
 	background-image: url(../img/home-space.jpg);
@@ -281,6 +319,28 @@
 .home-space-xy{
 	float: left;
 	padding: 60px 60px 60px 60px;
+}
+
+.G35eulogy{
+	font-family: "extrabold";
+	font-size: 20px;
+	color: white;
+	background-image: url(../img/G35background.png);
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+.G35text{
+	display: inline-block;
+	width: 50vw;
+	vertical-align: top;
+}
+
+.G35images{
+	display: inline-block;
+	min-width: 410px;
+	width: 22vw;
+	padding: 1%;
 }
 
 .repo{
@@ -541,7 +601,7 @@
 	max-height: 50vh;
 	text-align: justify;
 }
-/* for future details, copy the same thing but change the background-color, and number the detail to match */
+/* for future details, copy the same thing but change the background-color (add 1% to K in CMYK value), and number the detail to match */
 
 .gallery {
 	display: flex;
